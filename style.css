@@ -1,0 +1,72 @@
+body {
+  margin: 0;
+  background: url(cafe\ pic.avif);
+  background-image: cover;
+  height: 100vh;
+}
+
+.top {
+  display: flex;
+  padding: 0 10px; 
+  justify-content: space-between;
+}
+
+.top span {
+  display: flex;
+
+}
+
+.top ul {
+  display: flex;
+  
+}
+
+.top button {
+  margin: 10px 0 0 0;
+  font-size: 10px;
+  border: 1px solid white;
+  border-radius: 5px;
+  height: 40px;
+  font-weight: 600;
+}
+
+.top span img {
+  height: 30px;
+  width: 30px;
+  padding: 0 10px;
+  margin: 10px 0 0 0;
+}
+
+.top li {
+  padding: 0 10px;
+  list-style: none;
+}
+
+.top a {
+  text-decoration: none;
+  color: white;
+}
+
+.middle {
+  text-align: center;
+  margin: 10rem;
+}
+
+.middle h2 {
+  font-size: 50px;
+  font-weight: 900;
+  font-family: "Times New Roman", Times, serif;
+}
+
+.middle h1 {
+  font-size: 60px;
+  font-weight: 900;
+  margin: 30px;
+}
+
+.middle button {
+  border-radius: 5px;
+  height: 25px;
+  border: transparent;
+  width: 100px;
+}
